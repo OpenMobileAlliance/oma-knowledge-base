@@ -11,6 +11,17 @@ navigationVisible: true
 direction: vertical
 ---
   :::ShSegment
+---
+ui:
+  wrapper: w-fit mx-auto px-6 py-3 font-mono font-medium rounded-full text-sm sm:text-lg
+---
+<div class="flex items-center gap-8 pr-5 pl-5"> <img src="/logo.png" width="40" height="40" />
+
+  ⚡ [Join OMA at DISTRIBUTECH 2027](https://community.openmobilealliance.org/join-oma-at-ditech-2027){ .hover:cursor-pointer } • Atlanta, GA • 1–4 March 2027 • LwM2M for utilities across two tracks: Water 2.0 and Grid Edge • [Utility Membership](/join/utility){ .hover:cursor-pointer } •
+</div>
+  :::
+
+  :::ShSegment
   ---
   ui:
     wrapper: w-fit mx-auto px-3 sm:px-6 py-2 sm:py-3 font-mono font-medium rounded-full text-xs sm:text-lg
@@ -18,7 +29,7 @@ direction: vertical
   <div class="flex items-center gap-3 sm:gap-8 px-2 sm:px-5">
     <img src="/logo.png" width="40" height="40" class="hidden sm:block" />
 
-    • Meet OMA at [Smart City Expo World Congress](/oma-events/sce-2026){ .hover:cursor-pointer } • Barcelona • 3–5 November 2026 • Hall 3, Street F, Stand 90 • <br> • Live LwM2M demos • [Water 2.0 panel](/oma-events/sce-2026#water-20-panel){ .hover:cursor-pointer } • [Smart City SIG at the Madrid Pavilion](/oma-events/sce-2026#smart-city-sig-at-the-madrid-pavilion){ .hover:cursor-pointer } •
+    • Thank you for joining OMA at [Smart City Expo World Congress](/oma-events/sce-2026){ .hover:cursor-pointer } • <span class="hidden sm:inline">Barcelona • 3–5 November 2026 •</span> <br> • Read the [event recap](/oma-events/sce-2026){ .hover:cursor-pointer } • [Water 2.0 panel](/oma-events/sce-2026#water-20-panel){ .hover:cursor-pointer } • [Smart City SIG sessions](/oma-events/sce-2026#smart-city-sig-sessions){ .hover:cursor-pointer } •
   </div>
   :::
 
