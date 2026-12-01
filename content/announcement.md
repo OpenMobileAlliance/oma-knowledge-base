@@ -10,14 +10,16 @@ timer: 6
 navigationVisible: true
 direction: vertical
 ---
-  :::ShSegment
----
-ui:
-  wrapper: w-fit mx-auto px-6 py-3 font-mono font-medium rounded-full text-sm sm:text-lg
----
-<div class="flex items-center gap-8 pr-5 pl-5"> <img src="/logo.png" width="40" height="40" />
 
-  ⚡ [Join OMA at DISTRIBUTECH 2027](https://community.openmobilealliance.org/join-oma-at-ditech-2027){ .hover:cursor-pointer } • Atlanta, GA • 1–4 March 2027 • LwM2M for utilities across two tracks: Water 2.0 and Grid Edge • [Utility Membership](/join/utility){ .hover:cursor-pointer } •
+  :::ShSegment
+  ---
+  ui:
+    wrapper: w-fit mx-auto px-6 py-3 font-mono font-medium rounded-full text-sm sm:text-lg
+  ---
+<div class="flex items-center gap-8 pr-5 pl-5">
+  <img src="/logo.png" width="40" height="40" /> 
+
+  ⚡ [Join OMA at DTECH 2027](https://community.openmobilealliance.org/join-oma-at-ditech-2027){ .hover:cursor-pointer } • Atlanta, GA • 1–4 March 2027 • Booth 78043 • LwM2M for utilities across two tracks: Water 2.0 and Grid Edge • [Utility Membership](/join/utility){ .hover:cursor-pointer } •
 </div>
   :::
 
