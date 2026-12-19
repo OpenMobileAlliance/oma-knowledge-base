@@ -31,7 +31,7 @@ direction: vertical
   <div class="flex items-center gap-3 sm:gap-8 px-2 sm:px-5">
     <img src="/logo.png" width="40" height="40" class="hidden sm:block" />
 
-    🏆 OMA 2026 Accomplishments • [Read the year in review (PDF)](https://community.openmobilealliance.org/hubfs/OMA%202026%20Accomplishments.pdf){ .hover:cursor-pointer } • <span class="hidden sm:inline">Highlights from OMA's work across 2026 •</span>
+    🏆 OMA 2026 Accomplishments • [Read the year in review (PDF)](/documentation/general/OMA-2026-Accomplishments.pdf){ .hover:cursor-pointer target="_blank" } • <span class="hidden sm:inline">Highlights from OMA's work across 2026 •</span>
   </div>
   :::
 
